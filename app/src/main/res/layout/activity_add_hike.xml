@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_light"
+    android:fillViewport="true"
+    android:fitsSystemWindows="true"
+    tools:context=".activities.AddHikeActivity">
+
+    <!-- Toolbar -->
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        android:background="#4CAF50"
+        android:theme="@style/ThemeOverlay.AppCompat.Dark.ActionBar"
+        app:popupTheme="@style/ThemeOverlay.AppCompat.Light"
+        app:title="Add New Hike"
+        app:titleTextColor="@android:color/white"
+        android:elevation="4dp" />
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <!-- Hike Name -->
+            <EditText
+                android:id="@+id/etName"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Hike Name"
+                android:inputType="textPersonName"
+                android:maxLines="1"
+                android:gravity="center"
+                android:textAlignment="center" />
+
+            <!-- Location -->
+            <EditText
+                android:id="@+id/etLocation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Location"
+                android:inputType="textPostalAddress"
+                android:maxLines="1"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Date -->
+            <EditText
+                android:id="@+id/etDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Date (tap to pick)"
+                android:focusable="false"
+                android:inputType="none"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Length -->
+            <EditText
+                android:id="@+id/etLength"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Length (km)"
+                android:inputType="numberDecimal"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Elevation -->
+            <EditText
+                android:id="@+id/etElevation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Elevation Gain (m)"
+                android:inputType="number"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Duration -->
+            <EditText
+                android:id="@+id/etDuration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Estimated Duration (hours)"
+                android:inputType="text"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Difficulty -->
+            <Spinner
+                android:id="@+id/spinnerDifficulty"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Trail Type -->
+            <Spinner
+                android:id="@+id/spinnerTrailType"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Parking Availability -->
+            <RadioGroup
+                android:id="@+id/rgParking"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="8dp">
+
+                <RadioButton
+                    android:id="@+id/rbParkingYes"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Parking Available" />
+
+                <RadioButton
+                    android:id="@+id/rbParkingNo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="No Parking"
+                    android:layout_marginStart="16dp" />
+            </RadioGroup>
+
+            <!-- Equipment -->
+            <EditText
+                android:id="@+id/etEquipment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Equipment Needed"
+                android:inputType="textCapSentences"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Weather -->
+            <EditText
+                android:id="@+id/etWeather"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Weather Conditions"
+                android:inputType="textCapSentences"
+                android:gravity="center"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Description -->
+            <EditText
+                android:id="@+id/etDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Description"
+                android:inputType="textMultiLine"
+                android:minLines="3"
+                android:gravity="top|center_horizontal"
+                android:textAlignment="center"
+                android:layout_marginTop="8dp" />
+
+            <!-- Buttons -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp">
+
+                <Button
+                    android:id="@+id/btnCancel"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="CANCEL"
+                    android:layout_marginEnd="8dp" />
+
+                <Button
+                    android:id="@+id/btnSave"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="SAVE"
+                    android:layout_marginStart="8dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    file_paths.xml - FileProvider configuration for camera photos
+
+    Create this file at: app/src/main/res/xml/file_paths.xml
+
+    IMPORTANT: You need to create the 'xml' folder if it doesn't exist:
+    1. Right-click on 'res' folder
+    2. New > Android Resource Directory
+    3. Select 'xml' as Resource type
+    4. Click OK
+    5. Then create this file inside the xml folder
+-->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- External storage for pictures -->
+    <external-files-path
+        name="my_images"
+        path="Pictures/" />
+
+    <!-- External storage root -->
+    <external-path
+        name="external_files"
+        path="." />
+
+    <!-- Cache directory for temporary files -->
+    <cache-path
+        name="cache"
+        path="." />
+
+    <!-- Internal storage -->
+    <files-path
+        name="internal_files"
+        path="." />
+</paths>
