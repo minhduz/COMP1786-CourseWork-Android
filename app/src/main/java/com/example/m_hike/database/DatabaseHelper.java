@@ -9,7 +9,6 @@ import android.database.sqlite.SQLiteOpenHelper;
  * Handles database creation, upgrades, and provides database instance
  */
 public class DatabaseHelper extends SQLiteOpenHelper {
-
     // Database Info
     private static final String DATABASE_NAME = "mhike.db";
     private static final int DATABASE_VERSION = 1;
